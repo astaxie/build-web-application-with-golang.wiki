@@ -1,0 +1,1 @@
+create a new wiki page titled setup guide and contents from the file setup_guide.pages in the repo web-application
